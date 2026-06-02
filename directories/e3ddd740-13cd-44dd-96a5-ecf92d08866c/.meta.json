@@ -1,0 +1,21 @@
+{
+  "iri": "b32f4b80-78cc-4bc8-82a7-bbfeb2495360/9d6e066e-b0b6-43c8-9361-ebecbcc6ebd4",
+  "projectIri": "e3ddd740-13cd-44dd-96a5-ecf92d08866c",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Data Specification Vocabulary (DSV)"
+    },
+    "description": {
+      "en": "This specification defines terms needed to describe application profiles,"
+    },
+    "importedFromUrl": "https://tool.dataspecer.com/api/preview/en/index.html?iri=e27f744e-d71d-4601-ae66-a7d4bbbb2556",
+    "documentBaseUrl": "https://tool.dataspecer.com/api/preview/en/index.html?iri=e27f744e-d71d-4601-ae66-a7d4bbbb2556"
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

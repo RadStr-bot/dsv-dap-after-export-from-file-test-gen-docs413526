@@ -1,0 +1,12 @@
+{
+  "iri": "8dlkl",
+  "projectIri": "a0de5c11-285c-46c0-bb49-26ac4ae5fc02",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

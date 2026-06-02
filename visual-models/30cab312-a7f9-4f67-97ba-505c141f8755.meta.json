@@ -1,0 +1,12 @@
+{
+  "iri": "5zx45",
+  "projectIri": "30cab312-a7f9-4f67-97ba-505c141f8755",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

@@ -1,0 +1,12 @@
+{
+  "iri": "n4roi",
+  "projectIri": "e9087bed-1305-44ca-a26d-0bc58653a7df",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

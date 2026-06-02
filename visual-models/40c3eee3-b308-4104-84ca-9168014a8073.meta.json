@@ -1,0 +1,12 @@
+{
+  "iri": "626cb",
+  "projectIri": "40c3eee3-b308-4104-84ca-9168014a8073",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

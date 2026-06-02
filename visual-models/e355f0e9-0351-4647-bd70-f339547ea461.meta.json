@@ -1,0 +1,19 @@
+{
+  "iri": "80bb66a5-4182-4250-90c2-90b7f0b05a7b",
+  "projectIri": "e355f0e9-0351-4647-bd70-f339547ea461",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "View for Data Specification Vocabulary - Default Application Profile (DSV-DAP)"
+    },
+    "description": {
+      "en": "View model for the profile"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

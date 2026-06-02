@@ -1,0 +1,16 @@
+{
+  "iri": "i254ag",
+  "projectIri": "03d1a9ec-1695-4b6f-993d-354dae3e0c8f",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "adms"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

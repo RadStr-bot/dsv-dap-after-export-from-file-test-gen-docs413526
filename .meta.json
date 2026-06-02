@@ -1,0 +1,19 @@
+{
+  "iri": "b32f4b80-78cc-4bc8-82a7-bbfeb2495360",
+  "projectIri": "6593b9f9-252f-46ef-9d79-40f9a7ac8b89",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Data Specification Vocabulary - Default Application Profile (DSV-DAP)"
+    },
+    "description": {
+      "cs": ""
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

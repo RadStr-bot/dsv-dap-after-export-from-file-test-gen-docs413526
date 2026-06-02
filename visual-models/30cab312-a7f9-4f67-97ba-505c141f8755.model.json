@@ -1,0 +1,152 @@
+{
+  "identifier": "5zx45",
+  "version": 1,
+  "type": "http://dataspecer.com/resources/local/visual-model",
+  "entities": [
+    {
+      "type": [
+        "http://dataspecer.com/resources/local/visual-model"
+      ],
+      "representedModel": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "color": "#ff70a6",
+      "identifier": "8cb75"
+    },
+    {
+      "type": [
+        "http://dataspecer.com/resources/local/visual-model"
+      ],
+      "representedModel": "i254ag",
+      "color": "#ffd670",
+      "identifier": "zh7cg"
+    },
+    {
+      "identifier": "5zx45-model-metadata-entity",
+      "type": [
+        "entity-model-type"
+      ],
+      "label": {
+        "en": "Controlled Vocabularies"
+      }
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedEntity": "3nhmuufrnyam9b8bmtk",
+      "position": {
+        "x": 530,
+        "y": 450,
+        "anchored": null
+      },
+      "content": [],
+      "visualModels": [],
+      "type": [
+        "visual-node"
+      ],
+      "identifier": "6mnj"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedEntity": "64dc3ckq548mpmskqnj",
+      "position": {
+        "x": 490,
+        "y": 250,
+        "anchored": null
+      },
+      "content": [],
+      "visualModels": [],
+      "type": [
+        "visual-node"
+      ],
+      "identifier": "vary7"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedRelationship": "6823zekxmavmpmsl6e9",
+      "waypoints": [],
+      "visualSource": "6mnj",
+      "visualTarget": "vary7",
+      "type": [
+        "visual-relationship"
+      ],
+      "identifier": "ycdlf"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedEntity": "23ag34b0xyujmpmsn4vk",
+      "position": {
+        "x": 1050,
+        "y": 250,
+        "anchored": null
+      },
+      "content": [],
+      "visualModels": [],
+      "type": [
+        "visual-node"
+      ],
+      "identifier": "hfbfc"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedRelationship": "vk5kywn70f8mpmso41z",
+      "waypoints": [],
+      "visualSource": "vary7",
+      "visualTarget": "hfbfc",
+      "type": [
+        "visual-relationship"
+      ],
+      "identifier": "glw6s"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedEntity": "naq0bqfux0hmpmsuj6r",
+      "position": {
+        "x": 530,
+        "y": 0,
+        "anchored": null
+      },
+      "content": [],
+      "visualModels": [],
+      "type": [
+        "visual-node"
+      ],
+      "identifier": "jbdu7"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedRelationship": "n7eowp49h1mpmswm6t",
+      "waypoints": [],
+      "visualSource": "vary7",
+      "visualTarget": "jbdu7",
+      "type": [
+        "visual-relationship"
+      ],
+      "identifier": "fa0zq"
+    },
+    {
+      "model": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+      "representedRelationship": "21un08at21ujmpmsxv1p",
+      "waypoints": [
+        {
+          "x": 530,
+          "y": 200,
+          "anchored": null
+        },
+        {
+          "x": 350,
+          "y": 200,
+          "anchored": null
+        },
+        {
+          "x": 350,
+          "y": 290,
+          "anchored": null
+        }
+      ],
+      "visualSource": "vary7",
+      "visualTarget": "vary7",
+      "type": [
+        "visual-relationship"
+      ],
+      "identifier": "gaeq1"
+    }
+  ]
+}

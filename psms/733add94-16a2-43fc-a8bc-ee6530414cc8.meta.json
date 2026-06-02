@@ -1,0 +1,21 @@
+{
+  "iri": "f8f20994-a236-475f-839e-5b994681813b",
+  "projectIri": "733add94-16a2-43fc-a8bc-ee6530414cc8",
+  "types": [
+    "http://dataspecer.com/resources/v1/psm"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Application Profile Specification Document",
+      "cs": "Application Profile Specification Document"
+    },
+    "description": {
+      "en": "Data structure for Application Profile Specification Document. An Application Profile Specification Document contains human-readable version of an Application Profile.",
+      "cs": "Datová struktura pro Application Profile Specification Document. An Application Profile Specification Document contains human-readable version of an Application Profile."
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
